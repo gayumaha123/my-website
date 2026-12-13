@@ -1,2 +1,1 @@
-my-first fit repo
-this is a git practical session
+my first git repo
